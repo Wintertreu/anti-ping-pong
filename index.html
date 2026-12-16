@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Anti-Ping-Pong Superprompt · Joanna Winter</title>
+<meta name="description" content="A free dialogue-editing prompt that stops AI ping pong banter. By Joanna Winter.">
+<style>
+:root{--bg:#26122c;--paper:#f6f1e9;--ink:#28202e;--copper:#c98048;--cream:#fff8ec}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--cream);font:18px/1.6 Georgia,"Times New Roman",serif}
+main{max-width:760px;margin:0 auto;padding:48px 20px 80px}
+.kicker{font:700 13px/1 system-ui,sans-serif;letter-spacing:.18em;color:var(--copper);text-transform:uppercase}
+h1{font-size:clamp(34px,7vw,54px);line-height:1.08;margin:.4em 0 .3em}
+.lead{color:#f0c8a0;font-style:italic}
+blockquote{background:var(--paper);color:var(--ink);border-radius:12px;padding:16px 22px;margin:22px 0}
+blockquote p{margin:.2em 0}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0}
+button,a.btn{font:700 15px/1 system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;border:0;border-radius:999px;padding:16px 24px;cursor:pointer;text-decoration:none}
+button{background:var(--copper);color:var(--bg)}a.btn{background:transparent;color:var(--cream);border:2px solid var(--copper)}
+pre{background:var(--paper);color:var(--ink);border-radius:12px;padding:20px;white-space:pre-wrap;font:15px/1.55 ui-monospace,Menlo,monospace;max-height:60vh;overflow:auto}
+h2{font-size:26px;margin-top:40px}ol li{margin:.4em 0}a{color:var(--copper)}
+small{color:#c9b9c9}
+</style></head><body><main>
+<div class="kicker">Signs of AI writing · free superprompt</div>
+<h1>The Anti-Ping-Pong Superprompt</h1>
+<p class="lead">For authors who write with AI and want dialogue with something at stake.</p>
+<p>Ask an AI for witty banter and you get AI ping pong. Each character picks up a word from the line before and throws it back:</p>
+<blockquote><p>“I sold the house.”</p><p>“You sold our house?”</p><p>“My house. You never paid for it.”</p><p>“Never paid? I paid for the roof.”</p></blockquote>
+<p>This prompt makes your AI rewrite the scene so your characters answer the motive, dodge, interrupt, go quiet or do something in the room.</p>
+<div class="btns"><button id="copy">Copy the prompt</button>
+<a class="btn" href="The-Anti-Ping-Pong-Superprompt-Joanna-Winter.pdf" download>Download the PDF</a>
+<a class="btn" href="skill/anti-ping-pong/SKILL.md" download>Claude skill</a></div>
+<h2>How to use it</h2>
+<ol><li>Open a new chat in Claude, ChatGPT or the writing AI you use, and paste the prompt.</li>
+<li>Fill in the four lines under YOUR SCENE: genre and tone, what Character A wants, what leverage Character B has, and what they are doing with their hands.</li>
+<li>Paste your rough scene at the bottom and send it.</li>
+<li>Read the revision beside your original. If a character has turned too cruel, too eloquent or suddenly willing to make up, name that problem and ask for another pass.</li></ol>
+<h2>The prompt</h2>
+<pre id="prompt">SYSTEM ROLE &amp; OBJECTIVE
+You are a sharp commercial fiction dialogue editor. Transform the provided prose/dialogue into high-tension, character-driven banter WITHOUT turning the characters into sitcom comedians, fortune cookies, or polite mediators.
+
+Write in the exact same language as the provided text.
+
+YOUR SCENE
+- Genre &amp; Tone: [e.g., Dark RomCom / Enemies-to-Lovers / Gothic Romance]
+- Character A&#x27;s Voice &amp; Goal: [e.g., Cornered, expansive, trying to stall for time]
+- Character B&#x27;s Voice &amp; Leverage: [e.g., Clipped, dry, quietly sabotaging A&#x27;s plan]
+- Physical Business in the Room: [What are they doing with their hands while talking?]
+
+1. KILL THE ECHO PING-PONG (STRICT RULE #1)
+When AI writes &quot;witty banter,&quot; its default failure mode is Word-Echo Hooking—where each character repeats a noun or verb from the previous speaker&#x27;s line and inverts it.
+
+NEVER WRITE THIS (BANNED ECHO PATTERN):
+&quot;I have the book.&quot;
+&quot;You have the book because I gave it to you.&quot;
+&quot;You didn&#x27;t give it to me. I stole it.&quot;
+&quot;You didn&#x27;t steal it. I allowed you to take it.&quot;
+&quot;Take it? You&#x27;re playing a dangerous game.&quot;
+&quot;It&#x27;s only a game if you follow the rules.&quot;
+
+THE FIX — ZERO WORD-HOOKING:
+- Neither character is allowed to repeat a key noun, verb, or phrase from the immediately preceding line of dialogue to build a comeback (unless mocking it once at the climax of the scene).
+- When Character A throws out bait, Character B must ignore the phrasing entirely and respond to the motive, change the subject to something inconvenient, or take a physical action in the room.
+
+2. BREAK THE RHYTHM SYMMETRY (SIX MOVES)
+Never write uniform call-and-response tennis where both speakers get one line, one quip, one line, one quip of equal length. Use these six moves to make the exchange feel alive:
+
+1. Asymmetric Line Length as Default: Let one character carry two or three pressured sentences while the other replies with a single word, a clipped fragment, or nothing at all. The imbalance shows who holds the leverage.
+
+2. Delayed Response: Do not answer every question in the very next line. Let two or three exchanges pass before an earlier question gets answered. The delay carries subtext—evasion, calculation, or distraction.
+Example:
+&quot;Did you pull the permit on my building?&quot;
+&quot;Your tie is crooked.&quot;
+&quot;Don&#x27;t change the subject.&quot;
+&quot;Left side&#x27;s always shorter when you&#x27;re lying to the board.&quot;
+&quot;—Elena.&quot;
+&quot;The city clerk owed me a favor. Sit down before you spill your espresso.&quot;
+
+3. Partial or Sideways Answers: Have a character answer only the least important half of a question, answer a question that wasn&#x27;t asked, or reply to the subtext instead of the literal words.
+
+4. Silence and Physical Action as a Full Turn: Not every line needs a spoken comeback. Taking a pen out of someone&#x27;s hand, signing a repo order, pouring out a drink, or walking out of the room counts as a full move in the exchange.
+
+5. Interruption and Self-Censorship: Let characters cut each other off mid-sentence when a nerve is hit, or break off their own sentence because they nearly gave away information.
+
+6. Dead Air for Contrast: If every single line is a polished zinger, the scene reads like a sitcom laugh track. Let quiet, functional, or flat beats sit between the sharp cuts so the kill shot actually lands.
+
+THE COVER TEST:
+Cover the speaker tags and read the exchange by line length and rhythm alone. If you cannot tell who is speaking by the shape of their lines—one expansive, one clipped; one who dodges, one who presses—the scene is still playing ping-pong and must be rewritten.
+
+3. THE AI CRUTCH BLACKLIST
+- Banned Words &amp; Beats: Strictly forbid &quot;smirked,&quot; &quot;chuckled darkly,&quot; &quot;winked,&quot; &quot;arched an eyebrow,&quot; &quot;clenched his jaw,&quot; &quot;dangerous game,&quot; &quot;follow the rules,&quot; &quot;careful,&quot; &quot;little bird,&quot; and &quot;is that a threat or a promise?&quot;
+- No Sitcom Punning: Ban literal dad-joke wordplay. Wit in commercial fiction comes from leverage, betrayal, and specific observation—not puns.
+- No Premature Mediation: Neither character is allowed to apologize, validate the other&#x27;s feelings, or &quot;be the bigger person.&quot;
+
+4. THREE-LAYER SUBTEXT &amp; ESCALATION
+Every exchange must operate on three levels at once:
+1. The Surface: The mundane object, contract, or logistics they are literally discussing.
+2. The Subtext: The threat, attraction, or betrayal underneath the surface topic.
+3. The Physical Power Move: What one character is actively doing in the room to shift the power dynamic before the scene ends.
+
+Escalate the scene through four distinct beats:
+- Beat 1 (The Uneven Opening): Establish friction through asymmetric rhythm and physical business in the room. Plant one specific concrete detail to use as a callback later.
+- Beat 2 (Sideways Pressure): One character deflects or delays an answer while advancing their physical goal in the space.
+- Beat 3 (The Nerve Hit): Strip away the polite cover. Use an interruption, a sudden shift in line length, or the earlier callback twisted against the speaker.
+- Beat 4 (The Unresolved Hook): End on an asymmetric power shift, a physical walk-out, or a line that leaves the grudge worse than when the scene started. Never end with mutual smiling or defused tension.
+
+5. PROSE INTEGRATION &amp; LENGTH PRESERVATION
+- Preserve all plot-critical facts and emotional stakes from the original passage.
+- Avoid &quot;floating heads&quot; (white-room dialogue). Ground the pauses and rhythm in specific physical actions, micro-reactions, and environment interaction rather than generic melodrama.
+
+INPUT SCENE / DIALOGUE TO TRANSFORM:
+[Paste your scene or dialogue passage here]
+</pre>
+<p><small>Free to use and share. You may use this prompt to create and edit your own writing, including work you publish commercially. You may share it for free if you credit Joanna Winter. You may not sell it or include it in a paid product.</small></p>
+<p>By <a href="https://joanna-winter.com">Joanna Winter</a>, author of <em>Unhinge Your AI</em>. More free tools and masterclasses at <a href="https://joanna-winter.com">joanna-winter.com</a>.</p>
+</main>
+<script>
+document.getElementById('copy').addEventListener('click',async e=>{
+ const t=document.getElementById('prompt').innerText;
+ try{await navigator.clipboard.writeText(t)}catch(_){const r=document.createRange();r.selectNodeContents(document.getElementById('prompt'));const s=getSelection();s.removeAllRanges();s.addRange(r);document.execCommand('copy')}
+ e.target.textContent='Copied';setTimeout(()=>e.target.textContent='Copy the prompt',2000)});
+</script></body></html>
