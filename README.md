@@ -36,7 +36,3 @@ Download [`skill/anti-ping-pong/SKILL.md`](skill/anti-ping-pong/SKILL.md), put i
 ## License
 
 Free to use and share. You may use the guide and superprompt to create and edit your own writing, including work you publish commercially. You may share them for free if you credit Joanna Winter. You may not sell them or include them in a paid product, such as a plugin, bot, skill or prompt collection. See [LICENSE](LICENSE).
-
-## More from Joanna Winter
-
-I wrote 96 novels in 14 years before I ever used AI. Now I teach authors to write with AI and keep their own author voice. My book *Unhinge Your AI* covers this and every other default your AI falls back on. Find it, my genre masterclasses and my free tools at [joanna-winter.com](https://joanna-winter.com).
